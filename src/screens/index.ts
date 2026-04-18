@@ -1,0 +1,1 @@
+export {default as CalculadoraScreen} from './CalculadoraScreen/CalculateScreen'
